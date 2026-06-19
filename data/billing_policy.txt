@@ -1,0 +1,127 @@
+============================================================
+ACME SAAS PLATFORM — BILLING POLICY & FAQ
+Last Updated: January 2025
+============================================================
+
+SECTION 1: SUBSCRIPTION PLANS & PRICING
+-----------------------------------------
+Acme SaaS offers four subscription tiers:
+
+1. FREE PLAN
+   - Up to 3 users
+   - 5 GB storage
+   - Basic API access (100 requests/day)
+   - Community support only
+   - No credit card required
+
+2. STARTER PLAN — $29/month per workspace
+   - Up to 10 users
+   - 50 GB storage
+   - Standard API access (10,000 requests/day)
+   - Email support (response within 48 hours)
+   - Monthly billing only
+
+3. PROFESSIONAL PLAN — $99/month per workspace
+   - Up to 50 users
+   - 500 GB storage
+   - Advanced API access (100,000 requests/day)
+   - Priority email + chat support (response within 4 hours)
+   - Annual billing available (save 20%)
+
+4. ENTERPRISE PLAN — Custom pricing
+   - Unlimited users
+   - Custom storage
+   - Unlimited API access
+   - Dedicated support manager
+   - SLA guaranteed uptime of 99.9%
+   - Custom contract terms
+
+------------------------------------------------------------
+SECTION 2: BILLING CYCLE & INVOICE DATES
+------------------------------------------------------------
+- Monthly plans are billed on the same date each month (your subscription start date).
+- Annual plans are billed on the anniversary of the original subscription date.
+- Invoices are emailed to the account owner's registered email address within 24 hours of each billing cycle.
+- All invoices are also accessible under Account Settings → Billing → Invoice History.
+
+------------------------------------------------------------
+SECTION 3: PAYMENT METHODS ACCEPTED
+------------------------------------------------------------
+Acme SaaS accepts the following payment methods:
+- All major credit/debit cards (Visa, MasterCard, American Express, Discover)
+- PayPal
+- Bank transfers (Enterprise plans only, minimum 12-month commitment)
+- Purchase Orders (Enterprise plans only)
+
+Payment information is processed and stored securely through Stripe. Acme SaaS does not store raw card details on its servers.
+
+------------------------------------------------------------
+SECTION 4: FAILED PAYMENTS
+------------------------------------------------------------
+If a payment fails:
+- Day 0: Payment fails. An automated email notification is sent to the account owner.
+- Day 3: First automatic retry attempt.
+- Day 7: Second automatic retry attempt. Account is flagged as "Grace Period."
+- Day 14: Third automatic retry attempt. If payment still fails, account is downgraded to Free Plan.
+- Day 30: Account is suspended if no payment is received.
+
+To update your payment method, go to Account Settings → Billing → Update Payment Method.
+
+------------------------------------------------------------
+SECTION 5: REFUND POLICY
+------------------------------------------------------------
+5.1 Monthly Subscriptions:
+Refunds for monthly plans are NOT automatically issued once the billing cycle has begun. However, customers may submit a refund request within 7 days of the billing date for review. Refund approval is at the sole discretion of the Acme SaaS Billing team.
+
+5.2 Annual Subscriptions:
+Annual subscriptions are eligible for a pro-rated refund within the first 30 days of the subscription or renewal. After 30 days, annual subscription fees are non-refundable.
+
+5.3 Duplicate Charges:
+If you believe you have been charged in duplicate, contact billing@acmesaas.com with:
+- Your account email address
+- Invoice number(s) in question
+- Screenshot or bank statement showing the duplicate charge
+Duplicate charges are investigated within 3 business days and resolved within 5 business days.
+
+5.4 Disputed Charges:
+If you dispute a charge through your bank or credit card provider (chargeback), your account will be immediately suspended pending resolution. We strongly encourage customers to contact us directly before filing a chargeback, as disputes can be resolved faster through our billing team.
+
+------------------------------------------------------------
+SECTION 6: PLAN UPGRADES & DOWNGRADES
+------------------------------------------------------------
+Upgrades: Take effect immediately. You are charged the prorated difference for the remainder of the current billing cycle.
+
+Downgrades: Take effect at the end of the current billing cycle. No prorated refund is issued for downgrades.
+
+Plan changes can be made at: Account Settings → Billing → Change Plan.
+
+------------------------------------------------------------
+SECTION 7: CANCELLATION POLICY
+------------------------------------------------------------
+- You may cancel your subscription at any time from Account Settings → Billing → Cancel Subscription.
+- Upon cancellation, your account remains active until the end of the current paid billing period.
+- After the billing period ends, the account reverts to the Free Plan (data is not deleted immediately).
+- Account data is retained for 90 days after cancellation, after which it is permanently deleted.
+- To export your data before cancellation, use Settings → Data Export.
+
+------------------------------------------------------------
+SECTION 8: TAXES & VAT
+------------------------------------------------------------
+- Customers in the United States: Applicable sales tax is added where required by law.
+- Customers in the European Union: VAT is charged at the applicable rate for your country. Provide your VAT number in Account Settings → Billing → Tax Information to receive a VAT-exempt invoice.
+- Customers in India: GST at 18% is applied to all invoices. GST invoices are available upon request.
+
+------------------------------------------------------------
+SECTION 9: CONTACT BILLING SUPPORT
+------------------------------------------------------------
+Email: billing@acmesaas.com
+Phone: +1-800-ACME-BIL (Mon–Fri, 9 AM–6 PM EST)
+Live Chat: Available to Professional and Enterprise plan customers only.
+Response Times:
+  - Standard: 48 hours
+  - Priority (Pro/Enterprise): 4 hours
+  - Critical billing disputes: Within 24 hours
+
+============================================================
+END OF BILLING POLICY DOCUMENT
+============================================================

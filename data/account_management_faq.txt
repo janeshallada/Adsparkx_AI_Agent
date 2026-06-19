@@ -1,0 +1,83 @@
+============================================================
+ACME SAAS PLATFORM — ACCOUNT MANAGEMENT FAQ
+============================================================
+
+Q1: HOW DO I CHANGE MY EMAIL ADDRESS?
+To change your registered email address:
+1. Log in to your account at app.acmesaas.com.
+2. Click your profile avatar in the top-right corner.
+3. Select "Account Settings."
+4. Under the "Profile" tab, click "Edit" next to your email.
+5. Enter your new email address and click "Save."
+6. A verification link will be sent to the NEW email address. You must click this link within 24 hours to complete the email change.
+7. Until verification is complete, your old email address remains active for login.
+
+Q2: HOW DO I ADD TEAM MEMBERS TO MY WORKSPACE?
+To invite team members:
+1. Go to Workspace Settings → Members → Invite Members.
+2. Enter the email addresses of the users you want to invite (one per line or comma-separated).
+3. Assign a role: Admin, Editor, or Viewer.
+4. Click "Send Invitations."
+Invited users will receive an email invitation valid for 7 days. If the invitation expires, resend it from the Members page.
+Note: The number of team members you can invite depends on your subscription plan (Free: 3, Starter: 10, Professional: 50, Enterprise: unlimited).
+
+Q3: WHAT IS THE DIFFERENCE BETWEEN ADMIN, EDITOR, AND VIEWER ROLES?
+- Admin: Full access to all workspace settings, billing, and member management. Can delete the workspace.
+- Editor: Can create, edit, and delete content within the workspace. Cannot manage billing or members.
+- Viewer: Read-only access. Can view but cannot edit or create content.
+Role permissions can be customized further under Workspace Settings → Roles & Permissions (Professional and Enterprise plans only).
+
+Q4: HOW DO I TRANSFER WORKSPACE OWNERSHIP?
+Workspace ownership can only be transferred by the current owner:
+1. Go to Workspace Settings → General → Danger Zone.
+2. Click "Transfer Ownership."
+3. Enter the email of the new owner (they must be an existing Admin member).
+4. Confirm your password and click "Transfer."
+Ownership transfers are immediate and irreversible.
+
+Q5: HOW DO I DELETE MY ACCOUNT?
+Account deletion is permanent and irreversible. Before deleting:
+- Export all your data (Settings → Data Export).
+- Cancel your subscription if active.
+- Remove or transfer all team members.
+To delete your account:
+1. Go to Account Settings → Security → Delete Account.
+2. Type "DELETE" in the confirmation field.
+3. Enter your current password.
+4. Click "Permanently Delete Account."
+Your account and all associated data will be permanently deleted after a 14-day grace period. You may cancel the deletion request within this period by logging in.
+
+Q6: HOW DO I ENABLE TWO-FACTOR AUTHENTICATION (2FA)?
+1. Go to Account Settings → Security → Two-Factor Authentication.
+2. Click "Enable 2FA."
+3. Choose your method: Authenticator App (recommended) or SMS.
+4. For Authenticator App: Scan the QR code using Google Authenticator, Authy, or a compatible app.
+5. Enter the 6-digit code from the app to verify.
+6. Save the backup codes displayed on screen in a secure location.
+2FA is mandatory for Admin roles in Enterprise workspaces.
+
+Q7: WHAT HAPPENS IF I LOSE ACCESS TO MY 2FA DEVICE?
+1. On the login page, click "Use backup code."
+2. Enter one of the 10 backup codes you saved when enabling 2FA.
+3. Each backup code can only be used once.
+4. After logging in with a backup code, immediately reconfigure 2FA under Account Settings → Security.
+If you have lost both your 2FA device and all backup codes, contact support@acmesaas.com with a government-issued ID for identity verification. Recovery typically takes 3-5 business days.
+
+Q8: HOW DO I RESET MY PASSWORD?
+See the Password Reset Guide document in this knowledge base for full instructions.
+
+Q9: HOW DO I CLOSE A WORKSPACE (NOT DELETE MY ACCOUNT)?
+1. Go to Workspace Settings → General → Danger Zone.
+2. Click "Archive Workspace" to deactivate it without permanent deletion.
+   OR
+   Click "Delete Workspace" for permanent removal (irreversible after 30-day grace period).
+3. All members will lose access immediately.
+Note: Your personal account remains active after closing a workspace.
+
+Q10: HOW LONG IS DATA RETAINED AFTER ACCOUNT CANCELLATION?
+- Active data is retained for 90 days after subscription cancellation.
+- After 90 days, all data is permanently deleted from Acme SaaS servers.
+- Backup copies in disaster-recovery storage are purged within 180 days.
+- For compliance purposes, billing records and transaction logs are retained for 7 years per standard accounting regulations.
+
+============================================================

@@ -1,0 +1,25 @@
+# ============================================================
+# Persona-Adaptive Customer Support Agent — Python Dependencies
+# ============================================================
+
+# Google Gemini SDK (LLM + Embeddings)
+google-genai>=0.1.0
+
+# Streamlit Web UI
+streamlit>=1.30.0
+
+# Vector Database
+chromadb>=0.4.0
+
+# LangChain for document chunking & orchestration
+langchain>=0.1.0
+langchain-community>=0.0.20
+
+# PDF parsing
+pypdf>=3.0.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Additional utilities
+tenacity>=8.2.3       # Retry / exponential backoff for API calls

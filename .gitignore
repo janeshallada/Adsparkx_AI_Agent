@@ -1,0 +1,41 @@
+# ============================================================
+# persona-support-agent — .gitignore
+# ============================================================
+
+# Environment secrets — NEVER commit these
+.env
+
+# ChromaDB local vector store — generated at runtime, can be large
+chroma_db/
+*.chroma
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+
+# macOS metadata
+.DS_Store
+
+# Test/build artifacts
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# Jupyter notebooks (if any)
+.ipynb_checkpoints/

@@ -1,0 +1,109 @@
+============================================================
+ACME SAAS PLATFORM — BROWSER & COOKIE TROUBLESHOOTING GUIDE
+============================================================
+
+OVERVIEW
+--------
+If you are experiencing loading issues, blank screens, login loops, or errors
+accessing the Acme SaaS dashboard, clearing your browser's cookies and cache
+is often the fastest solution. This guide walks you through the steps for all
+major browsers.
+
+------------------------------------------------------------
+STEP 1: CLEAR COOKIES AND CACHE — GOOGLE CHROME
+------------------------------------------------------------
+1. Click the three-dot menu (⋮) in the top-right corner of Chrome.
+2. Select "Settings."
+3. Scroll down and click "Privacy and Security" in the left sidebar.
+4. Click "Clear Browsing Data."
+5. Set the Time Range to "All Time."
+6. Check the following boxes:
+   - Cookies and other site data
+   - Cached images and files
+7. Click "Clear Data."
+8. Close and reopen Chrome.
+9. Navigate to app.acmesaas.com and log in again.
+
+Keyboard shortcut (Windows/Linux): Ctrl + Shift + Delete
+Keyboard shortcut (Mac): Cmd + Shift + Delete
+
+------------------------------------------------------------
+STEP 2: CLEAR COOKIES AND CACHE — MOZILLA FIREFOX
+------------------------------------------------------------
+1. Click the hamburger menu (☰) in the top-right corner.
+2. Select "Settings."
+3. Click "Privacy & Security" in the left menu.
+4. Scroll to "Cookies and Site Data" section.
+5. Click "Clear Data."
+6. Check both "Cookies and Site Data" and "Cached Web Content."
+7. Click "Clear."
+8. Restart Firefox.
+
+------------------------------------------------------------
+STEP 3: CLEAR COOKIES AND CACHE — MICROSOFT EDGE
+------------------------------------------------------------
+1. Click the three-dot menu (...) in the top-right corner.
+2. Select "Settings."
+3. Click "Privacy, Search, and Services."
+4. Under "Clear Browsing Data," click "Choose What to Clear."
+5. Set Time Range to "All Time."
+6. Check "Cookies and other site data" and "Cached images and files."
+7. Click "Clear Now."
+8. Restart Edge.
+
+------------------------------------------------------------
+STEP 4: CLEAR COOKIES AND CACHE — SAFARI (MAC)
+------------------------------------------------------------
+1. Click "Safari" in the menu bar at the top.
+2. Select "Preferences" (or Settings on macOS Ventura+).
+3. Click the "Privacy" tab.
+4. Click "Manage Website Data."
+5. Type "acmesaas.com" in the search bar.
+6. Select it and click "Remove."
+7. Click "Done."
+8. Also go to: Develop → Empty Caches (if the Develop menu is visible).
+   To enable Develop menu: Safari → Preferences → Advanced → check "Show Develop menu."
+
+------------------------------------------------------------
+ADDITIONAL TROUBLESHOOTING STEPS
+------------------------------------------------------------
+
+If clearing cookies and cache did not resolve your issue, try the following:
+
+1. DISABLE BROWSER EXTENSIONS
+   - Extensions (especially ad blockers and VPNs) can interfere with the platform.
+   - Open an Incognito/Private window and try accessing the platform again.
+   - If it works in Incognito, disable extensions one by one to identify the culprit.
+
+2. CHECK YOUR INTERNET CONNECTION
+   - Try loading another website (e.g., google.com) to confirm internet connectivity.
+   - If using a VPN, try disconnecting it and accessing the platform again.
+   - Try switching from Wi-Fi to a wired connection if possible.
+
+3. VERIFY JAVASCRIPT IS ENABLED
+   - The Acme SaaS platform requires JavaScript to be enabled.
+   - Chrome: Settings → Privacy and Security → Site Settings → JavaScript → Allowed.
+
+4. TRY A DIFFERENT BROWSER
+   - If the issue persists, try accessing the platform on a different browser.
+   - The platform is fully supported on: Chrome 110+, Firefox 110+, Edge 110+, Safari 16+.
+
+5. CHECK PLATFORM STATUS
+   - Visit status.acmesaas.com to see if there is an ongoing platform incident.
+   - Subscribe to status notifications to receive alerts for future incidents.
+
+6. FORCE REFRESH THE PAGE
+   - Windows/Linux: Ctrl + F5 (or Ctrl + Shift + R)
+   - Mac: Cmd + Shift + R
+   - This bypasses the local browser cache without needing to clear all cookies.
+
+------------------------------------------------------------
+STILL HAVING ISSUES?
+------------------------------------------------------------
+If none of the above steps resolve your issue, please contact support:
+- Email: support@acmesaas.com
+- Live Chat: Available within the app (click the "?" icon in the bottom-right)
+- Include: Your browser name/version, operating system, screenshots of errors,
+  and which troubleshooting steps you have already tried.
+
+============================================================
